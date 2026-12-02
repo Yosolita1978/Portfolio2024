@@ -81,6 +81,7 @@ URL: https://sonetobot.vercel.app/
 
 ## Profiles
 - LinkedIn: https://www.linkedin.com/in/crissrodriguez/
+- CV (PDF): https://www.yosola.co/docs/cristina-rodriguez-cv-engineering-2026.pdf
 - GitHub: https://github.com/Yosolita1978
 - Google Play: https://play.google.com/store/apps/developer?id=yosola
 - YouTube: https://www.youtube.com/@crissrodriguez9940/videos

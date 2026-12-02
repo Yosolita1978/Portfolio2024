@@ -149,6 +149,7 @@ My CV is the authoritative source for dates and titles: https://www.yosola.co/do
 - Site: https://www.yosola.co/
 - Email: yosola@gmail.com
 - LinkedIn: https://www.linkedin.com/in/crissrodriguez/
+- CV (PDF): https://www.yosola.co/docs/cristina-rodriguez-cv-engineering-2026.pdf
 - GitHub: https://github.com/Yosolita1978
 - YouTube: https://www.youtube.com/@crissrodriguez9940/videos
 
